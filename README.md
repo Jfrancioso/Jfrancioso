@@ -1,47 +1,105 @@
 # Hi there, I'm Joey <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
 
-I'm a **Software Developer** based in Ohio with a passion for building web applications and exploring new technologies. My current interests include **C#**, **.NET**, **MSSQL**, and **Unity**. I'm excited about working on impactful software that makes a positive difference in the world.
+I'm a **Software Engineer** based in Ohio with a background that blends **healthcare, military service, and software development**. I specialize in building **full-stack web applications** using **C#, .NET, SQL Server, and Vue.js**, with a strong focus on solving real-world problems.
 
-Outside of work, I'm passionate about cultivating meaningful relationships, promoting proactive health management, and the prospect of a multi-planetary species. In my free time, I enjoy spending time with my favorite cat named Mars!
+My journey started as a **Combat Medic in the U.S. Army**, and that foundation still drives how I think today — build systems that are **reliable, efficient, and impactful**.
 
-## About Me
+---
 
-- 🔭 I'm currently working on three projects: **PortfolioWebsite**, **Purrfect Flight**, and **PlatoonMedic** – a full-stack web applciation for my resume/skills/projects and a blog, a cat-themed Unity side scroller game and a medical tracker for military medics.
-- 🌱 I'm constantly learning new things and exploring new technologies to build better software.
-- 💬 Ask me about how I got started in coding, how I can help you with your projects, or anything else that comes to mind!
+## 🚀 What I'm Focused On
 
-## Connect with Me
+- Building **scalable web applications** with clean architecture and strong backend foundations  
+- Improving my expertise in **.NET Core, APIs, and system design**  
+- Leveraging **Palantir Foundry & AIP** for data-driven applications and real-world decision support  
+- Exploring **AI-assisted applications**, especially in healthcare and analytics  
+- Creating **side projects that sharpen real-world engineering skills**  
 
-Find me on the following platforms:
+---
+
+## 🧠 About Me
+
+- 🔭 Currently working on:
+  - **Medical Lab Dashboard** → A data-driven tool for analyzing antimicrobial susceptibility and detecting anomalies  
+- 🌱 Actively leveling up in:
+  - **ASP.NET Core, API design, authentication (JWT)**  
+  - **Vue 3 + state management patterns**  
+  - **Database design & performance optimization (SQL Server)**  
+  - **Palantir Foundry (Ontology, data pipelines, AIP workflows)**  
+- 🛠️ Day-to-day:
+  - Debugging legacy systems, building features, and shipping production code in a team environment  
+- 💬 Ask me about:
+  - Transitioning into tech  
+  - .NET development & backend architecture  
+  - Building side projects that actually improve your skills  
+  - Working with data platforms like Foundry  
+
+---
+
+## 🧩 Technologies & Tools
+
+**Backend**
+- C# / .NET (Framework + Core)
+- ASP.NET Core Web API
+- SQL Server (SSMS)
+
+**Frontend**
+- Vue.js (Vue 3, Vuex, Router)
+- JavaScript / HTML / CSS
+
+**Data / Platforms**
+- Palantir Foundry (Ontology Manager, Pipelines, AIP)
+
+**Other**
+- Unity (C# scripting)
+- Azure DevOps
+- Git / GitHub
+
+---
+
+## ⚡ Philosophy
+
+I’m driven by building software that actually **matters** — whether that’s:
+- Improving **data-driven decision making**
+- Creating tools that **help people act faster and smarter**
+- Designing systems that are **clean, reliable, and scalable**
+
+Long-term, I’m especially interested in the intersection of:
+> **Software + Data + AI + Real-world impact**
+
+---
+
+## 🌍 Outside of Tech
+
+- 🐈 Taking care of my cats (Mars + the growing crew 🐾)
+- 🏂 Snowboarding & staying active (Peloton, fitness)
+- 📈 Investing & learning about markets
+- 🛠️ Working on home projects and building out my workspace
+- 🤔 Thinking about the future — from AI to becoming a multi-planetary species
+
+---
+
+## 🤝 Connect with Me
 
 - [LinkedIn](https://linkedin.com/in/jfrancioso)
 
-## Technologies and Tools
+---
 
-Here are some of the technologies and tools that I have experience with:
-
-![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/-.NET-512BD4?style=flat-square&logo=.net&logoColor=white)
-![MSSQL](https://img.shields.io/badge/-MSSQL-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
-![Unity](https://img.shields.io/badge/-Unity-000000?style=flat-square&logo=unity&logoColor=white)
-![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-
-## GitHub Stats
+## 📊 GitHub Stats
 
 ![Joey's GitHub stats](https://github-readme-stats.vercel.app/api?username=Jfrancioso&show_icons=true&theme=dracula)
 
-## Top Languages
+## 🔝 Top Languages
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Jfrancioso&layout=compact&theme=dracula)](https://github.com/Jfrancioso/github-readme-stats)
 
-## Featured Projects
+---
 
-| Project | Description | Tech | Preview |
-| --- | --- | --- | --- |
-| [TenmoCashWave](https://github.com/Jfrancioso/TenmoCashWave) | A command-line interface (CLI) application that simulates a money transfer service. | ![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white) ![.NET](https://img.shields.io/badge/-.NET-512BD4?style=flat-square&logo=.net&logoColor=white) ![MSSQL](https://img.shields.io/badge/-MSSQL-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white) | ![TenmoCashWave](https://media.giphy.com/media/7Rrq6998rQiYIFrmxR/giphy.gif) |
-| [PurrfectFlight](https://github.com/Jfrancioso/PurrfectFlightUnityGame) | A 2D flight game where players control a cat that collects fish while dodging obstacles. | ![Unity](https://img.shields.io/badge/-Unity-000000?style=flat-square&logo=unity&logoColor=white) ![C#](https://img.shields.io/badge/-C%23-239120?style=flat-square&logo=c-sharp&logoColor=white) | ![PurrfectFlight](https://media.giphy.com/media/pPvtdMKRD17ssFlQun/giphy.gif) |
-|[WeatherApplication](https://github.com/Jfrancioso/Weather-App) | A weather forecast application built with JSX, Tailwind CSS, and React. | ![JSX](https://img.shields.io/badge/-JSX-61DAFB?style=flat-square&logo=react&logoColor=white) ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=white) | ![Weather App](https://media.giphy.com/media/KH5c6rYVQaepQhMHem/giphy.gif)
+## ⭐ Featured Projects
+
+| Project | Description | Tech |
+| --- | --- | --- |
+| [TenmoCashWave](https://github.com/Jfrancioso/TenmoCashWave) | CLI app simulating a money transfer service with account management and transactions. | C#, .NET, MSSQL |
+| [PurrfectFlight](https://github.com/Jfrancioso/PurrfectFlightUnityGame) | A 2D Unity game where a cat navigates obstacles and collects items. | Unity, C# |
+| [WeatherApplication](https://github.com/Jfrancioso/Weather-App) | Weather app using modern frontend tools and API integration. | React, Tailwind, JS |
+
+---
