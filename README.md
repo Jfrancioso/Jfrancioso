@@ -1,105 +1,31 @@
-# Hi there, I'm Joey <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30"> 
+# Joey · Full-stack software engineer
 
-I'm a **Software Engineer** based in Ohio with a background that blends **healthcare, military service, and software development**. I specialize in building **full-stack web applications** using **C#, .NET, SQL Server, and Vue.js**, with a strong focus on solving real-world problems.
+[LinkedIn](https://www.linkedin.com/in/jfrancioso/) · [Chatterbub](https://chatterbub.com) · [3D video store](https://chatterbub.com/store) · [Repositories](https://github.com/Jfrancioso?tab=repositories)
 
-My journey started as a **Combat Medic in the U.S. Army**, and that foundation still drives how I think today — build systems that are **reliable, efficient, and impactful**.
+I’m based in Ohio and have three years of experience building and maintaining .NET applications in production. I work primarily with **C#, ASP.NET Core, SQL Server and Vue 3**.
 
----
+My background in healthcare, including service as a U.S. Army combat medic, taught me to look at a measurement in context. That habit carries into my software. When I put a number on a screen, I want people to be able to trace it back to the evidence behind it.
 
-## 🚀 What I'm Focused On
+## Chatterbub
 
-- Building **scalable web applications** with clean architecture and strong backend foundations  
-- Improving my expertise in **.NET Core, APIs, and system design**  
-- Leveraging **Palantir Foundry & AIP** for data-driven applications and real-world decision support  
-- Exploring **AI-assisted applications**, especially in healthcare and analytics  
-- Creating **side projects that sharpen real-world engineering skills**  
+A movie that everyone thinks is average can earn the same score as one that half the audience loves and half hates. I built [Chatterbub](https://chatterbub.com) to show the difference.
 
----
+Chatterbub analyzes public reactions to movies, TV shows, games and books. Open [Dune: Part Three](https://chatterbub.com/title/movie/1170608) to compare platforms, switch between post counts and score weights, or select a bubble to read the original post.
 
-## 🧠 About Me
+### Engineering decisions
 
-- 🔭 Currently working on:
-  - **Medical Lab Dashboard** → A data-driven tool for analyzing antimicrobial susceptibility and detecting anomalies  
-- 🌱 Actively leveling up in:
-  - **ASP.NET Core, API design, authentication (JWT)**  
-  - **Vue 3 + state management patterns**  
-  - **Database design & performance optimization (SQL Server)**  
-  - **Palantir Foundry (Ontology, data pipelines, AIP workflows)**  
-- 🛠️ Day-to-day:
-  - Debugging legacy systems, building features, and shipping production code in a team environment  
-- 💬 Ask me about:
-  - Transitioning into tech  
-  - .NET development & backend architecture  
-  - Building side projects that actually improve your skills  
-  - Working with data platforms like Foundry  
+- **Separate interpretation from scoring.** Claude classifies posts from X and Bluesky. Steam reviewers provide their own recommendation. C# calculates the [weighted score](https://chatterbub.com/how-it-works) and accounts for small samples.
+- **Test the interpretation.** I check classifier changes against posts I’ve labeled by hand. In a separate audit of 261 quotes, I found 257 word for word in the original posts and traced the other four to quoted posts or images.
+- **Control API costs.** I store score snapshots and cache results so the site can serve repeat visits without another round of paid API calls.
 
----
+I also built [Chatterbubster](https://chatterbub.com/store), a second interface for the same catalog. Visitors can walk through a 3D video store, pick up a case and read audience reactions on the back.
 
-## 🧩 Technologies & Tools
+**Production stack** · .NET 8 · Entity Framework Core · SQL Server · Vue 3 · Azure · Cloudflare · GitHub Actions
 
-**Backend**
-- C# / .NET (Framework + Core)
-- ASP.NET Core Web API
-- SQL Server (SSMS)
+## Other work
 
-**Frontend**
-- Vue.js (Vue 3, Vuex, Router)
-- JavaScript / HTML / CSS
+**Medical Lab Dashboard** · A healthcare analytics project in progress. I’m building a dashboard for exploring antimicrobial susceptibility data and investigating unusual patterns in lab results.
 
-**Data / Platforms**
-- Palantir Foundry (Ontology Manager, Pipelines, AIP)
+**[PurrfectFlight](https://github.com/Jfrancioso/PurrfectFlightUnityGame)** · A 2D side-scroller I built in Unity to explore physics, sprites and collision detection in C#.
 
-**Other**
-- Unity (C# scripting)
-- Azure DevOps
-- Git / GitHub
-
----
-
-## ⚡ Philosophy
-
-I’m driven by building software that actually **matters** — whether that’s:
-- Improving **data-driven decision making**
-- Creating tools that **help people act faster and smarter**
-- Designing systems that are **clean, reliable, and scalable**
-
-Long-term, I’m especially interested in the intersection of:
-> **Software + Data + AI + Real-world impact**
-
----
-
-## 🌍 Outside of Tech
-
-- 🐈 Taking care of my cats (Mars + the growing crew 🐾)
-- 🏂 Snowboarding & staying active (Peloton, fitness)
-- 📈 Investing & learning about markets
-- 🛠️ Working on home projects and building out my workspace
-- 🤔 Thinking about the future — from AI to becoming a multi-planetary species
-
----
-
-## 🤝 Connect with Me
-
-- [LinkedIn](https://linkedin.com/in/jfrancioso)
-
----
-
-## 📊 GitHub Stats
-
-![Joey's GitHub stats](https://github-readme-stats.vercel.app/api?username=Jfrancioso&show_icons=true&theme=dracula)
-
-## 🔝 Top Languages
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Jfrancioso&layout=compact&theme=dracula)](https://github.com/Jfrancioso/github-readme-stats)
-
----
-
-## ⭐ Featured Projects
-
-| Project | Description | Tech |
-| --- | --- | --- |
-| [TenmoCashWave](https://github.com/Jfrancioso/TenmoCashWave) | CLI app simulating a money transfer service with account management and transactions. | C#, .NET, MSSQL |
-| [PurrfectFlight](https://github.com/Jfrancioso/PurrfectFlightUnityGame) | A 2D Unity game where a cat navigates obstacles and collects items. | Unity, C# |
-| [WeatherApplication](https://github.com/Jfrancioso/Weather-App) | Weather app using modern frontend tools and API integration. | React, Tailwind, JS |
-
----
+I’m particularly interested in healthcare software, data visualization and evaluating AI systems. If you’re working in any of those areas, [I’d be glad to connect](https://www.linkedin.com/in/jfrancioso/).
